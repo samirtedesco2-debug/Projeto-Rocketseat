@@ -20,6 +20,8 @@ body {
   background-size: cover; */
 
   background: url(assets/assets/bg-mobile.jpg) no-repeat center/cover;
+  height: 100vh;
+  overflow: hidden;
 }
 
 .light {
@@ -46,9 +48,12 @@ body {
   #switch {
     & button {
       border: 1px solid var(--surface-color);
-      right: 0;
-      left: initial;
+      animation: slide-in 3s ease-in-out forwards;
       background: #fff url(assets/assets/moon-stars.svg) no-repeat center;
+    }
+
+    & button:hover {
+      outline: 3px solid rgba(1, 1, 0, 0.797);
     }
 
     & span {
@@ -73,7 +78,8 @@ body {
 }
 
 #container {
-  width: 360px;
+  width: 100%;
+  max-width: 588px;
   margin: 56px auto 0px auto;
   padding: 0 24px;
 }
@@ -116,7 +122,12 @@ body {
     transform: translateY(-50%);
     top: 50%;
     left: 0;
+    animation: slide-back 2s ease-in-out forwards;
     z-index: 1;
+  }
+
+  & button:hover {
+    outline: 3px solid rgba(217, 255, 1, 0.429);
   }
 
   & span {
@@ -179,5 +190,29 @@ ul {
     background: rgba(255, 255, 255, 0.2);
     border-radius: 50%;
     transition: 0.5s;
+  }
+}
+
+@media (min-width: 700px) {
+  body {
+    background: url(assets/assets/bg-desktop.jpg) no-repeat center/cover;
+  }
+}
+
+@keyframes slide-in {
+  from {
+    left: 0;
+  }
+  to {
+    left: 50%;
+  }
+}
+
+@keyframes slide-back {
+  from {
+    left: 50%;
+  }
+  to {
+    left: 0;
   }
 }
