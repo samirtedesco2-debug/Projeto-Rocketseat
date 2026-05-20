@@ -13,74 +13,62 @@
 }
 
 body {
-  /*AGRUPANDO O BACKGROUND
-   background-image: url(assets/assets/bg-mobile.jpg);
-  background-repeat: no-repeat;
-  background-position: center;
-  background-size: cover; */
-
   background: url(assets/assets/bg-mobile.jpg) no-repeat center/cover;
-  height: 100vh;
+  height: 100%;
   overflow: hidden;
 }
 
 .light {
   background: url(assets/assets/bg-mobile-light.jpg) no-repeat center/cover;
+}
 
-  & #profile {
-    & a {
-      color: #000000;
-      font-weight: bold;
-    }
-  }
+.light #profile a {
+  color: #000000;
+  font-weight: bold;
+}
 
-  & ul li a {
-    color: #000000;
-    background: rgba(000, 000, 000, 0.02);
-    border: 1px solid rgba(000, 000, 000, 0.5);
-  }
+.light ul li a {
+  color: #000000;
+  background: rgba(0, 0, 0, 0.02);
+  border: 1px solid rgba(0, 0, 0, 0.5);
+}
 
-  & ul li a:hover {
-    background: rgba(000, 000, 000, 0.05);
-    border: 1px solid rgb(0, 0, 0);
-  }
+.light ul li a:hover {
+  background: rgba(0, 0, 0, 0.05);
+  border: 1px solid rgb(0, 0, 0);
+}
 
-  #switch {
-    & button {
-      border: 1px solid var(--surface-color);
-      animation: slide-in 3s ease-in-out forwards;
-      background: #fff url(assets/assets/moon-stars.svg) no-repeat center;
-    }
+.light #switch button {
+  border: 1px solid var(--surface-color);
+  animation: slide-in 3s ease-in-out forwards;
+  background: #fff url(assets/assets/moon-stars.svg) no-repeat center;
+}
 
-    & button:hover {
-      outline: 3px solid rgba(1, 1, 0, 0.797);
-    }
+.light #switch button:hover {
+  outline: 3px solid rgba(1, 1, 0, 0.797);
+}
 
-    & span {
-      background: rgb(236, 213, 213);
-      border: 1px solid rgb(61, 45, 45);
-    }
-  }
+.light #switch span {
+  background: rgb(236, 213, 213);
+  border: 1px solid rgb(61, 45, 45);
+}
 
-  #social-links {
-    & img:hover {
-      background: rgba(182, 23, 23, 0.2);
-      border-radius: 20%;
-      transition: 0.5s;
-    }
+.light #social-links img:hover {
+  background: rgba(182, 23, 23, 0.2);
+  border-radius: 20%;
+  transition: 0.5s;
+}
 
-    & .github:hover {
-      background: rgba(182, 23, 23, 0.2);
-      border-radius: 50%;
-      transition: 0.5s;
-    }
-  }
+.light #social-links a#github:hover {
+  background: rgba(182, 23, 23, 0.2);
+  border-radius: 50%;
+  transition: 0.5s;
 }
 
 #container {
   width: 100%;
   max-width: 588px;
-  margin: 56px auto 0px auto;
+  margin: 26px auto 0px auto;
   padding: 0 24px;
 }
 
@@ -186,7 +174,7 @@ ul {
     transition: 0.5s;
   }
 
-  & .github:hover {
+  & a#github:hover {
     background: rgba(255, 255, 255, 0.2);
     border-radius: 50%;
     transition: 0.5s;
